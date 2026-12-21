@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Event Management System — RepoRevive Starter Project
 
 ## 1. Project Introduction
@@ -291,3 +292,6 @@ Run the following manual verification checklist after implementing features:
 5. **Production Build & Responsiveness:**
    - Run `npm run build` and ensure it completes with zero errors.
    - Inspect all pages at mobile (`375px`) and desktop (`1280px`) widths using browser DevTools.
+=======
+# team_06
+>>>>>>> 7e7de4751d550f146290e6529d7ad5fd0c9f96c5
